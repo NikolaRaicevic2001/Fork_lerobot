@@ -12,12 +12,12 @@ pip install lerobot[reachy2] && \
 
 # 4. Run our scripts
 python -m lerobot.datasets.v30.convert_dataset_v21_to_v30 \
-  --repo-id=pollen-robotics/pick_and_place_bottle
+  --repo-id=pollen-robotics/pick_and_place_bottle --push-to-hub=false
 
 ls ~/.cache/huggingface/lerobot/pollen-robotics/
 ls ~/.cache/huggingface/lerobot/pollen-robotics/pick_and_place_bottle/meta
 
-  lerobot-train \
+lerobot-train \
   --dataset.repo_id=pollen-robotics/pick_and_place_bottle \
   --policy.type=act \
   --job_name=reachy2_lerobot_act \
